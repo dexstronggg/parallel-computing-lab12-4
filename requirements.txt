@@ -1,0 +1,6 @@
+numpy==2.5.5
+mpi4py==4.1.2
+cupy-cuda12x==14.3.0
+matplotlib==3.11.2
+nvidia-ml-py==13.620.70
+impi-rt==2021.19.3; sys_platform == "win32"

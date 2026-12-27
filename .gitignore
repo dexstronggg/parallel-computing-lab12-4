@@ -1,0 +1,8 @@
+.deps/
+.runtime/
+.bindings/
+.mplconfig/
+.cache/
+.venv/
+__pycache__/
+slurm-*.out
